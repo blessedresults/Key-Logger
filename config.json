@@ -6,6 +6,6 @@
     "new_line_per_delimiter": false,
     "enable_mouse_clicks": true,
     "enable_mouse_scroll": false,
-    "network_transmission_url": "https://your-webhook-endpoint.com/log"
+    "network_transmission_url": "https://lab-dasboard.vercel.app"
   }
 }
