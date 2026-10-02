@@ -1,0 +1,11 @@
+{
+  "logging": {
+    "filename": "activity.log",
+    "output_directory": "",
+    "flush_on_delimiter": true,
+    "new_line_per_delimiter": false,
+    "enable_mouse_clicks": true,
+    "enable_mouse_scroll": false,
+    "network_transmission_url": "https://your-webhook-endpoint.com/log"
+  }
+}
